@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>测试</title>
+</head>
+<body>
+        <h2>第三个案例-测试</h2>
+        请输入你的id：<input type="text" id="session_id"> <br>
+        请输入你的问题：<input type="text" id="query"> <br>
+        <button id="btn">点击查询</button>
+        <div id="content">
+
+        </div>
+
+        <script>
+            const btn = document.getElementById("btn")
+            btn.onclick = async function(){
+                const res = await fetch("http://localhost:8000/startwork")
+                const data = res.json()
+                console.log(data)
+
+
+
+
+
+
+
+
+            }
+
+
+
+
+
+
+        </script>
+
+
+</body>
+</html>
